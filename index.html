@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Garden</title>
+    <style>
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .head-img {
+            width: 100%;
+            height: 150px;
+        }
+
+        .nav {
+            background-color: rgb(2, 48, 2);
+            color: white;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 0;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            color: rgb(2, 48, 2);
+            font-weight: bolder;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        hr {
+            border: none;
+            border-top: 3px solid rgb(2, 48, 2);
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .flower {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border: 3px solid rgb(2, 48, 2);
+            border-radius: 10px;
+            display: block;
+        }
+
+        .services {
+            background-color: rgb(145, 218, 145);
+            width: 100%;
+            max-width: 300px;
+            padding: 20px 30px;
+            border: 2px solid rgb(2, 48, 2);
+            border-radius: 10px;
+        }
+
+        .h2_1 {
+            color: rgb(2, 48, 2);
+            margin-top: 0;
+            text-align: center;
+        }
+
+        .services ul {
+            padding-left: 20px;
+            line-height: 1.8;
+            font-weight: 500;
+        }
+
+        .h2_2 {
+            color: rgb(2, 48, 2);
+            background-color: rgb(145, 218, 145);
+            padding: 12px;
+            text-align: center;
+            border: 2px solid rgb(2, 48, 2);
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            border: 2px solid rgb(2, 48, 2);
+            border-collapse: collapse;
+            font-size: 18px;
+            margin: 0 auto 30px auto;
+            width: 100%;
+            max-width: 500px;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid rgb(2, 48, 2);
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: rgb(2, 48, 2);
+            color: white;
+        }
+
+        .ab_foot {
+            background-color: rgb(145, 218, 145);
+            border: 2px solid rgb(2, 48, 2);
+            border-radius: 10px;
+            text-align: center;
+            padding: 12px;
+        }
+
+        .ab_foot a {
+            color: rgb(2, 48, 2);
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+
+        footer {
+            background-color: rgb(2, 48, 2);
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <img class="head-img" src="images/images.jpeg" alt="Garden Banner">
+
+    <div class="nav">
+        <div class="nav-item">Home</div>
+        <div class="nav-item">|</div>
+        <div class="nav-item">About Us</div>
+        <div class="nav-item">|</div>
+        <div class="nav-item">Tips</div>
+        <div class="nav-item">|</div>
+        <div class="nav-item">Contact</div>Read More About Us -->
+    </div>
+
+    <div class="container">
+        <h1>Welcome to Green Garden</h1>
+        <hr>
+        
+        <p class="intro">
+            Green Garden is a simple website to learn about gardening, plants and home gardening tips.
+        </p>
+
+        <div class="main-content">
+            <div class="image-box">
+                <img class="flower" src="images/red-geranium-flowers-dark-background_84443-82204.avif" alt="Red Geranium Flowers">
+            </div>
+
+            <div class="services">
+                <h2 class="h2_1">Our Services</h2>
+                <ul>
+                    <li>Gardening Guidance</li>
+                    <li>Plant Care Tips</li>
+                    <li>Seasonal Planting</li>
+                    <li>Home Garden Ideas</li>
+                </ul>
+            </div>Read More About Us -->
+        </div>
+        
+        <h2 class="h2_2">Popular Plants</h2>
+
+        <table>
+            <tr>
+                <th>Plant</th>
+                <th>Type</th>
+                <th>Season</th>
+            </tr>
+            <tr>
+                <td>Rose</td>
+                <td>Flower</td>
+                <td>Spring</td>
+            </tr>
+            <tr>
+                <td>Marigold</td>
+                <td>Flower</td>
+                <td>Winter</td>
+            </tr>
+            <tr>
+                <td>Basil</td>
+                <td>Herb</td>
+                <td>Summer</td>
+            </tr>
+        </table>
+
+        <div class="ab_foot">
+            <a href="About.html">Read More About Us --></a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Green Garden. All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
